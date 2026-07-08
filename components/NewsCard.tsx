@@ -29,11 +29,11 @@ export function NewsCard({ item }: NewsCardProps) {
           className="object-cover transition-transform duration-300 group-hover:scale-[1.02] motion-reduce:transform-none"
         />
       </div>
-      <div className="flex flex-1 flex-col p-6">
+      <div className="flex flex-1 flex-col p-4 sm:p-6">
         <span className="inline-flex w-fit bg-mint/20 px-2 py-0.5 text-xs font-medium tracking-wide text-banknote">
           {categoryLabel}
         </span>
-        <h3 className="mt-3 font-display text-xl font-semibold tracking-tight text-ink group-hover:text-banknote">
+        <h3 className="mt-3 font-display text-lg font-semibold tracking-tight text-ink group-hover:text-banknote sm:text-xl">
           {item.title}
           <span
             className="ml-1.5 inline-block text-base font-normal text-sand"
@@ -42,7 +42,7 @@ export function NewsCard({ item }: NewsCardProps) {
             ↗
           </span>
         </h3>
-        <p className="mt-3 flex-1 text-sm leading-relaxed text-ink/75 sm:text-[0.95rem]">
+        <p className="mt-2.5 flex-1 text-sm leading-relaxed text-ink/75 sm:mt-3 sm:text-[0.95rem]">
           {item.summary}
         </p>
         <div className="mt-5 flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 border-t border-sand/60 pt-4">

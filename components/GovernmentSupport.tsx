@@ -11,13 +11,13 @@ export function GovernmentSupport({ content }: GovernmentSupportProps) {
       className="border-b border-sand/60"
       aria-labelledby="government-heading"
     >
-      <div className="mx-auto max-w-5xl px-5 py-16 sm:px-8 sm:py-20">
+      <div className="mx-auto max-w-5xl px-4 py-14 sm:px-8 sm:py-20">
         <p className="text-xs font-medium tracking-[0.14em] text-sand uppercase">
           {content.eyebrow}
         </p>
         <h2
           id="government-heading"
-          className="mt-3 max-w-2xl font-display text-3xl font-semibold tracking-tight text-ink sm:text-4xl"
+          className="mt-3 max-w-2xl font-display text-2xl font-semibold tracking-tight text-ink sm:text-4xl"
         >
           {content.title}
         </h2>

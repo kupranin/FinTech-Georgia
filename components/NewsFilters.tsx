@@ -25,7 +25,7 @@ interface NewsFiltersProps {
 export function NewsFilters({ value, onChange }: NewsFiltersProps) {
   return (
     <div
-      className="flex flex-wrap gap-x-1 gap-y-2"
+      className="scrollbar-none -mx-1 flex flex-nowrap gap-1 overflow-x-auto px-1 pb-1 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0 sm:pb-0"
       role="tablist"
       aria-label="კატეგორიები"
     >
@@ -38,7 +38,7 @@ export function NewsFilters({ value, onChange }: NewsFiltersProps) {
             role="tab"
             aria-selected={active}
             onClick={() => onChange(filter.value)}
-            className={`focus-ring rounded px-3 py-1.5 text-sm transition-colors ${
+            className={`focus-ring rounded whitespace-nowrap px-3 py-1.5 text-sm transition-colors ${
               active
                 ? "bg-banknote font-medium text-paper"
                 : "text-ink/65 hover:text-banknote"

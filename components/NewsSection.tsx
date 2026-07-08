@@ -10,15 +10,15 @@ export function NewsSection() {
       className="border-b border-sand/60"
       aria-labelledby="news-heading"
     >
-      <div className="mx-auto max-w-5xl px-5 py-16 sm:px-8 sm:py-20">
+      <div className="mx-auto max-w-5xl px-4 py-14 sm:px-8 sm:py-20">
         <h2
           id="news-heading"
-          className="font-display text-3xl font-semibold tracking-tight text-ink sm:text-4xl"
+          className="font-display text-2xl font-semibold tracking-tight text-ink sm:text-4xl"
         >
           {newsSectionCopy.title}
         </h2>
 
-        <ul className="mt-12 grid list-none gap-6 p-0 sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="mt-10 grid list-none gap-5 p-0 sm:grid-cols-2 lg:grid-cols-3">
           {items.map((item) => (
             <li key={item.id} className="h-full">
               <NewsCard item={item} />

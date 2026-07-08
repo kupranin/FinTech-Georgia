@@ -18,32 +18,32 @@ export function Header({ content, locale, homeHref = "" }: HeaderProps) {
     { label: content.nav.about, href: anchor("#about") },
     { label: content.nav.why, href: anchor("#why") },
     { label: content.nav.government, href: anchor("#government") },
-    { label: content.nav.contact, href: anchor("#contact") },
     { label: content.nav.news, href: "/news" },
+    { label: content.nav.contact, href: anchor("#contact") },
   ];
 
   return (
     <header className="sticky top-0 z-40 border-b border-sand/70 bg-paper/95 backdrop-blur-sm">
-      <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-6 gap-y-3 px-5 py-3.5 sm:px-8">
+      <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-4 gap-y-2 px-4 py-3 sm:px-8">
         <a
           href={homeHref || "#top"}
-          className="focus-ring flex items-center gap-2.5 rounded"
+          className="focus-ring flex min-w-0 items-center gap-2 rounded"
         >
           <Image
             src="/logo-fg.png"
             alt={SITE_NAME}
             width={40}
             height={40}
-            className="h-9 w-9 sm:h-10 sm:w-10"
+            className="h-8 w-8 sm:h-10 sm:w-10"
             priority
           />
-          <span className="font-display text-lg font-semibold tracking-tight text-ink sm:text-xl">
+          <span className="truncate font-display text-base font-semibold tracking-tight text-ink sm:text-xl">
             {SITE_NAME}
           </span>
         </a>
 
         <nav
-          className="order-3 flex w-full flex-wrap items-center gap-x-4 gap-y-2 text-sm text-ink/75 sm:order-none sm:w-auto sm:justify-center md:gap-x-5"
+          className="scrollbar-none order-3 -mx-1 flex w-[calc(100%+0.5rem)] flex-nowrap items-center gap-3 overflow-x-auto px-1 pb-1 text-[0.82rem] text-ink/75 sm:order-none sm:mx-0 sm:w-auto sm:flex-wrap sm:overflow-visible sm:px-0 sm:pb-0 sm:text-sm md:gap-x-5"
           aria-label="Primary"
         >
           {navItems.map((item) => (
@@ -57,7 +57,7 @@ export function Header({ content, locale, homeHref = "" }: HeaderProps) {
           ))}
         </nav>
 
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-2.5">
           <LanguageSwitcher
             locale={locale}
             labels={content.languageSwitcher}

@@ -11,8 +11,8 @@ interface FooterProps {
 export function Footer({ content, locale }: FooterProps) {
   return (
     <footer className="border-t border-banknote bg-banknote text-paper">
-      <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-4 px-5 py-8 sm:px-8">
-        <div className="flex items-center gap-3">
+      <div className="mx-auto flex max-w-5xl flex-col items-start justify-between gap-4 px-4 py-7 sm:flex-row sm:items-center sm:px-8 sm:py-8">
+        <div className="flex items-center gap-2.5">
           <span className="inline-flex h-8 w-8 items-center justify-center rounded bg-white p-1">
             <Image
               src="/logo-fg.png"
@@ -22,7 +22,7 @@ export function Footer({ content, locale }: FooterProps) {
               className="h-6 w-6"
             />
           </span>
-          <p className="text-sm text-paper/70">{content.footer.copyright}</p>
+          <p className="text-xs text-paper/70 sm:text-sm">{content.footer.copyright}</p>
         </div>
 
         <div className="flex items-center gap-5">
