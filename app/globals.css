@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+:root {
+  /* Brand navy from FG mark / banner */
+  --ink: #0b1428;
+  --banknote: #142450;
+  --mint: #8fa3c8;
+  --paper: #f4f6fa;
+  --sand: #a8b0c0;
+}
+
+@theme inline {
+  --color-ink: var(--ink);
+  --color-banknote: var(--banknote);
+  --color-mint: var(--mint);
+  --color-paper: var(--paper);
+  --color-sand: var(--sand);
+  --font-display: var(--font-noto-serif-georgian);
+  --font-sans: var(--font-noto-sans-georgian);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .motion-fade-up {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-noto-sans-georgian), system-ui, sans-serif;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--banknote) 28%, transparent);
+  color: var(--ink);
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(0.75rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.motion-fade-up {
+  animation: fade-up 0.7s ease-out both;
+}
+
+.focus-ring:focus-visible {
+  outline: 2px solid var(--banknote);
+  outline-offset: 3px;
+}
+
+.hero-geometry {
+  background-color: var(--banknote);
+  background-image:
+    linear-gradient(
+      135deg,
+      transparent 42%,
+      color-mix(in srgb, white 5%, transparent) 42%,
+      color-mix(in srgb, white 5%, transparent) 58%,
+      transparent 58%
+    ),
+    linear-gradient(
+      135deg,
+      transparent 18%,
+      color-mix(in srgb, white 3.5%, transparent) 18%,
+      color-mix(in srgb, white 3.5%, transparent) 34%,
+      transparent 34%
+    ),
+    linear-gradient(
+      135deg,
+      transparent 70%,
+      color-mix(in srgb, #0b1428 55%, transparent) 70%,
+      color-mix(in srgb, #0b1428 55%, transparent) 100%
+    );
+  background-size: 120% 160%, 90% 140%, 100% 100%;
+  background-position: -20% 40%, 80% -10%, 0 0;
+  background-repeat: no-repeat;
+}
